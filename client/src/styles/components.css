@@ -1,0 +1,266 @@
+
+.header{
+
+    text-align:center;
+
+    margin-bottom:50px;
+
+}
+
+
+.header h1{
+
+    font-size:56px;
+
+    font-weight:800;
+
+    letter-spacing:-2px;
+
+    background:
+    linear-gradient(
+        90deg,
+        #60a5fa,
+        #a78bfa
+    );
+
+    -webkit-background-clip:text;
+
+    background-clip:text;
+
+    color:transparent;
+
+}
+.header p{
+
+    margin-top:15px;
+
+    font-size:22px;
+
+    color:#cbd5e1;
+
+}
+.header span{
+
+    display:inline-block;
+
+    margin-top:15px;
+
+    font-size:14px;
+
+    color:#94a3b8;
+
+}
+.footer{
+
+    margin-top:80px;
+
+    padding:25px;
+
+    width:100%;
+
+    text-align:center;
+
+    color:#94a3b8;
+
+    font-size:14px;
+
+    border-top:
+    1px solid rgba(255,255,255,0.08);
+
+}
+
+
+.footer a{
+
+    color:#60a5fa;
+
+    text-decoration:none;
+
+}
+
+
+.footer a:hover{
+
+    text-decoration:underline;
+
+}
+
+.loader{
+
+    margin:40px auto;
+
+    text-align:center;
+
+    font-size:18px;
+
+    color:#60a5fa;
+
+}
+.error{
+
+    max-width:700px;
+
+    margin:30px auto;
+
+    padding:15px 20px;
+
+    border-radius:12px;
+
+    background:
+    rgba(239,68,68,0.15);
+
+    border:
+    1px solid rgba(239,68,68,0.4);
+
+    color:#fca5a5;
+
+    text-align:center;
+
+}
+
+.recommendation-card{
+
+    margin-top:30px;
+
+}
+
+
+.recommendation-card h2{
+
+    color:#f8fafc;
+
+    margin-bottom:20px;
+
+}
+
+
+.recommendation-card li{
+
+    margin:12px 0;
+
+    color:#cbd5e1;
+
+}
+
+
+@media(max-width:768px){
+
+
+.header h1{
+
+    font-size:40px;
+
+}
+
+
+.header p{
+
+    font-size:18px;
+
+}
+}
+/* =========================
+   LOADER
+========================= */
+
+
+.loader{
+
+display:flex;
+
+flex-direction:column;
+
+align-items:center;
+
+justify-content:center;
+
+margin:50px auto;
+
+padding:30px;
+
+text-align:center;
+
+}
+
+
+
+.loader-circle{
+
+width:70px;
+
+height:70px;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+margin-bottom:20px;
+
+}
+
+
+
+.spinner{
+
+width:55px;
+
+height:55px;
+
+border-radius:50%;
+
+border:
+
+5px solid rgba(255,255,255,0.15);
+
+border-top:
+
+5px solid #60a5fa;
+
+animation:
+
+spin 1s linear infinite;
+
+}
+
+
+
+@keyframes spin{
+
+
+from{
+
+transform:rotate(0deg);
+
+}
+
+
+to{
+
+transform:rotate(360deg);
+
+}
+
+
+}
+
+
+
+.loader h3{
+
+font-size:22px;
+
+margin-bottom:20px;
+
+}
+
+.loader-steps{
+
+color:#94a3b8;
+
+font-size:15px;
+
+line-height:1.8;
+
+}
